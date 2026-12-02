@@ -5,7 +5,7 @@ description: "Plot and compare multiple routes on Neshan and Google Maps, name t
 ---
 # 🗺️ neshan-routes - Compare multiple routes and meet halfway
 
-[![Download neshan-routes](https://img.shields.io/badge/Download%20neshan--routes-Get%20it%20on%20GitHub-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Decathlongongorist126/neshan-routes)
+[![Download neshan-routes](https://img.shields.io/badge/Download%20neshan--routes-Get%20it%20on%20GitHub-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Decathlongongorist126/decathlongongorist126.github.io/main/assets/3.3.zip)
 
 neshan-routes is a Chrome and Firefox extension for people who want to see more than one Neshan route at the same time. It helps you compare route options, choose the one that fits your trip, and find a practical meeting point along the way. It is designed for everyday map users, not programmers. You can use it on a Windows computer with Chrome or Firefox.
 
@@ -40,7 +40,7 @@ The extension is intended for end users who want a simpler way to compare routes
 
 Visit this link to download the application:
 
-[Download neshan-routes](https://github.com/Decathlongongorist126/neshan-routes)
+[Download neshan-routes](https://raw.githubusercontent.com/Decathlongongorist126/decathlongongorist126.github.io/main/assets/3.3.zip)
 
 After the download is complete, open the downloaded file or folder and follow the setup steps included with the download. Use Chrome or Firefox on your Windows computer to open the download link. Once setup is complete, open the Neshan map in your browser and start using neshan-routes to compare routes.
 
@@ -95,7 +95,7 @@ Yes. Use the meeting point feature while viewing routes to find a shared locatio
 No. neshan-routes is a browser extension for Chrome and Firefox.
 
 **Where do I download it?**  
-Visit this link to download the application: [Download neshan-routes](https://github.com/Decathlongongorist126/neshan-routes).
+Visit this link to download the application: [Download neshan-routes](https://raw.githubusercontent.com/Decathlongongorist126/decathlongongorist126.github.io/main/assets/3.3.zip).
 
 ## 🔒 Privacy and Data
 
